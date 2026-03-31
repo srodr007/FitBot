@@ -7,9 +7,9 @@ export function Hero() {
       <div className="absolute inset-0 bg-gradient-to-b from-olive-900 via-olive-950 to-olive-950" />
 
       <div className="relative z-10 w-full max-w-4xl mx-auto">
-        <div className="flex items-center justify-center gap-6 sm:gap-10">
+        <div className="flex flex-col items-center sm:flex-row sm:justify-center gap-8 sm:gap-10">
           {/* Left: text */}
-          <div className="text-left max-w-md">
+          <div className="text-center sm:text-left max-w-md">
             <div className="animate-fade-in-up delay-100">
               <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-olive-600/25 text-olive-300 text-xs tracking-wide uppercase">
                 <span className="w-1.5 h-1.5 rounded-full bg-olive-400 animate-pulse" />
@@ -29,7 +29,7 @@ export function Hero() {
               Tu entrenador personal con inteligencia artificial, directamente en WhatsApp. Se adapta a ti, a tus objetivos y a tu ritmo.
             </p>
 
-            <div className="animate-fade-in-up delay-500 mt-8 flex flex-col sm:flex-row items-start gap-3">
+            <div className="animate-fade-in-up delay-500 mt-8 flex flex-col sm:flex-row items-center sm:items-start gap-3">
               <a
                 href="#demo"
                 className="flex items-center gap-2.5 px-6 py-3 rounded-full bg-olive-200 text-olive-950 text-sm font-medium transition-colors duration-200 hover:bg-white"
@@ -59,7 +59,7 @@ export function Hero() {
               />
             </div>
             {/* Speech bubbles - chat style */}
-            <div className="absolute top-0 sm:top-2 -right-44 sm:-right-56 flex flex-col items-start gap-2 max-w-[170px] sm:max-w-[210px]">
+            <div className="mt-3 sm:mt-0 sm:absolute sm:top-2 sm:-right-56 flex flex-col items-start gap-2 max-w-[210px]">
               {/* Message 1 */}
               <div className="relative animate-msg-pop delay-800 bg-olive-800/60 border border-olive-700/25 rounded-2xl rounded-bl-none px-3.5 py-2.5">
                 <p className="text-xs sm:text-sm text-white font-medium">
